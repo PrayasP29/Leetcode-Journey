@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0817-linked-list-components](https://github.com/PrayasP29/Leetcode-Journey/tree/master/0817-linked-list-components) |
 | [0819-most-common-word](https://github.com/PrayasP29/Leetcode-Journey/tree/master/0819-most-common-word) |
 | [0821-shortest-distance-to-a-character](https://github.com/PrayasP29/Leetcode-Journey/tree/master/0821-shortest-distance-to-a-character) |
+| [0860-lemonade-change](https://github.com/PrayasP29/Leetcode-Journey/tree/master/0860-lemonade-change) |
 | [0877-stone-game](https://github.com/PrayasP29/Leetcode-Journey/tree/master/0877-stone-game) |
 | [0905-sort-array-by-parity](https://github.com/PrayasP29/Leetcode-Journey/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/PrayasP29/Leetcode-Journey/tree/master/0922-sort-array-by-parity-ii) |
@@ -538,6 +539,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/PrayasP29/Leetcode-Journey/tree/master/0055-jump-game) |
 | [0179-largest-number](https://github.com/PrayasP29/Leetcode-Journey/tree/master/0179-largest-number) |
 | [0324-wiggle-sort-ii](https://github.com/PrayasP29/Leetcode-Journey/tree/master/0324-wiggle-sort-ii) |
+| [0860-lemonade-change](https://github.com/PrayasP29/Leetcode-Journey/tree/master/0860-lemonade-change) |
 | [1363-largest-multiple-of-three](https://github.com/PrayasP29/Leetcode-Journey/tree/master/1363-largest-multiple-of-three) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/PrayasP29/Leetcode-Journey/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [1903-largest-odd-number-in-string](https://github.com/PrayasP29/Leetcode-Journey/tree/master/1903-largest-odd-number-in-string) |
