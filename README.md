@@ -458,6 +458,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0279-perfect-squares](https://github.com/PrayasP29/Leetcode-Journey/tree/master/0279-perfect-squares) |
 | [0435-non-overlapping-intervals](https://github.com/PrayasP29/Leetcode-Journey/tree/master/0435-non-overlapping-intervals) |
 | [0509-fibonacci-number](https://github.com/PrayasP29/Leetcode-Journey/tree/master/0509-fibonacci-number) |
+| [0678-valid-parenthesis-string](https://github.com/PrayasP29/Leetcode-Journey/tree/master/0678-valid-parenthesis-string) |
 | [0746-min-cost-climbing-stairs](https://github.com/PrayasP29/Leetcode-Journey/tree/master/0746-min-cost-climbing-stairs) |
 | [0877-stone-game](https://github.com/PrayasP29/Leetcode-Journey/tree/master/0877-stone-game) |
 | [1025-divisor-game](https://github.com/PrayasP29/Leetcode-Journey/tree/master/1025-divisor-game) |
@@ -507,6 +508,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/PrayasP29/Leetcode-Journey/tree/master/0451-sort-characters-by-frequency) |
 | [0520-detect-capital](https://github.com/PrayasP29/Leetcode-Journey/tree/master/0520-detect-capital) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/PrayasP29/Leetcode-Journey/tree/master/0557-reverse-words-in-a-string-iii) |
+| [0678-valid-parenthesis-string](https://github.com/PrayasP29/Leetcode-Journey/tree/master/0678-valid-parenthesis-string) |
 | [0709-to-lower-case](https://github.com/PrayasP29/Leetcode-Journey/tree/master/0709-to-lower-case) |
 | [0819-most-common-word](https://github.com/PrayasP29/Leetcode-Journey/tree/master/0819-most-common-word) |
 | [0821-shortest-distance-to-a-character](https://github.com/PrayasP29/Leetcode-Journey/tree/master/0821-shortest-distance-to-a-character) |
@@ -554,6 +556,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0324-wiggle-sort-ii](https://github.com/PrayasP29/Leetcode-Journey/tree/master/0324-wiggle-sort-ii) |
 | [0435-non-overlapping-intervals](https://github.com/PrayasP29/Leetcode-Journey/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/PrayasP29/Leetcode-Journey/tree/master/0455-assign-cookies) |
+| [0678-valid-parenthesis-string](https://github.com/PrayasP29/Leetcode-Journey/tree/master/0678-valid-parenthesis-string) |
 | [0860-lemonade-change](https://github.com/PrayasP29/Leetcode-Journey/tree/master/0860-lemonade-change) |
 | [1363-largest-multiple-of-three](https://github.com/PrayasP29/Leetcode-Journey/tree/master/1363-largest-multiple-of-three) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/PrayasP29/Leetcode-Journey/tree/master/1877-minimize-maximum-pair-sum-in-array) |
@@ -688,6 +691,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0144-binary-tree-preorder-traversal](https://github.com/PrayasP29/Leetcode-Journey/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/PrayasP29/Leetcode-Journey/tree/master/0145-binary-tree-postorder-traversal) |
 | [0496-next-greater-element-i](https://github.com/PrayasP29/Leetcode-Journey/tree/master/0496-next-greater-element-i) |
+| [0678-valid-parenthesis-string](https://github.com/PrayasP29/Leetcode-Journey/tree/master/0678-valid-parenthesis-string) |
 | [0739-daily-temperatures](https://github.com/PrayasP29/Leetcode-Journey/tree/master/0739-daily-temperatures) |
 | [1019-next-greater-node-in-linked-list](https://github.com/PrayasP29/Leetcode-Journey/tree/master/1019-next-greater-node-in-linked-list) |
 | [2487-remove-nodes-from-linked-list](https://github.com/PrayasP29/Leetcode-Journey/tree/master/2487-remove-nodes-from-linked-list) |
@@ -837,4 +841,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3898-find-the-degree-of-each-vertex](https://github.com/PrayasP29/Leetcode-Journey/tree/master/3898-find-the-degree-of-each-vertex) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0678-valid-parenthesis-string](https://github.com/PrayasP29/Leetcode-Journey/tree/master/0678-valid-parenthesis-string) |
 <!---LeetCode Topics End-->
